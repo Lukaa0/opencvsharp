@@ -1656,8 +1656,6 @@ static partial class Cv2
             throw new ArgumentNullException(nameof(src1));
         if (src2 is null)
             throw new ArgumentNullException(nameof(src2));
-        if (window is null)
-            throw new ArgumentNullException(nameof(window));
         src1.ThrowIfDisposed();
         src2.ThrowIfDisposed();
         window.ThrowIfDisposed();
